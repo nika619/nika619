@@ -1,5 +1,5 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 190" width="1200" height="190" role="img" aria-label="Winner of LovHack Season 2 with PARITY. Top 25 team at HCLTech AMPlified Season 1, Round 2. 14 plus products shipped. Green CI builds on every push.">
-<title>Winner of LovHack Season 2 with PARITY. Top 25 team at HCLTech AMPlified Season 1, Round 2. 14 plus products shipped. Green CI builds on every push.</title>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 190" width="1200" height="190" role="img" aria-label="Winner of LovHack Season 2 with PARITY. Top 25 team at HCLTech AMPlified Season 1, Round 2. 20 plus projects built. Green CI builds on every push.">
+<title>Winner of LovHack Season 2 with PARITY. Top 25 team at HCLTech AMPlified Season 1, Round 2. 20 plus projects built. Green CI builds on every push.</title>
 <style>
 
 .card { fill: #16130F; stroke: #2E271F; stroke-width: 1.5; }
@@ -48,8 +48,8 @@
   <rect x="613" y="10" width="280" height="170" rx="18" class="card"/>
   <rect x="613" y="10" width="280" height="170" rx="18" class="edge" style="animation-delay:1.30s"/>
   <rect x="644" y="99" width="8" height="14" rx="2" fill="#E8A33D" class="bar" style="animation-delay:0.70s"/><rect x="655" y="89" width="8" height="24" rx="2" fill="#E8A33D" class="bar" style="animation-delay:0.82s"/><rect x="666" y="95" width="8" height="18" rx="2" fill="#E8A33D" class="bar" style="animation-delay:0.94s"/><rect x="677" y="79" width="8" height="34" rx="2" fill="#E8A33D" class="bar" style="animation-delay:1.06s"/>
-  <text x="708" y="98" class="big">14+</text>
-  <text x="708" y="126" class="lab">Products shipped</text>
+  <text x="708" y="98" class="big">20+</text>
+  <text x="708" y="126" class="lab">Projects built</text>
   <text x="708" y="148" class="sub">AI apps · games · 3D sites</text>
 </g>
 <g class="tile" style="animation-delay:0.45s">

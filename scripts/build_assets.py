@@ -193,7 +193,7 @@ def proof() -> str:
     tiles = [
         ("WINNER", "LovHack Season 2", "with PARITY", "trophy"),
         ("TOP 25", "HCLTech AMPlified", "Season 1 · Round 2", "ring"),
-        ("14+", "Products shipped", "AI apps · games · 3D sites", "bars"),
+        ("20+", "Projects built", "AI apps · games · 3D sites", "bars"),
         ("CI ✓", "Green builds", "on every push", "check"),
     ]
     tw, gap = 282, 24
@@ -249,7 +249,7 @@ def proof() -> str:
 @keyframes bob {{ 0%, 100% {{ transform: translateY(0) rotate(0); }} 50% {{ transform: translateY(-4px) rotate(-3deg); }} }}
 @keyframes twinkle {{ 0%, 100% {{ transform: scale(.4); opacity: .2; }} 50% {{ transform: scale(1.2); opacity: 1; }} }}
 """
-    return svg(W, H, "".join(parts), style, "Winner of LovHack Season 2 with PARITY. Top 25 team at HCLTech AMPlified Season 1, Round 2. 14 plus products shipped. Green CI builds on every push.")
+    return svg(W, H, "".join(parts), style, "Winner of LovHack Season 2 with PARITY. Top 25 team at HCLTech AMPlified Season 1, Round 2. 20 plus projects built. Green CI builds on every push.")
 
 
 # ── Project cards ─────────────────────────────────────────────────────

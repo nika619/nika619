@@ -9,7 +9,7 @@
   <a href="https://portfolio-mayankk1720.vercel.app/"><img src="https://img.shields.io/badge/Portfolio-Live-F4EDE2?style=for-the-badge&labelColor=16130F" alt="Portfolio"></a>
 </p>
 
-<img src="assets/motion/proof.svg" alt="Winner of LovHack Season 2 with PARITY. Top 25 team at HCLTech AMPlified Season 1, Round 2. 14 plus products shipped. Green CI builds on every push." width="100%">
+<img src="assets/motion/proof.svg" alt="Winner of LovHack Season 2 with PARITY. Top 25 team at HCLTech AMPlified Season 1, Round 2. 20 plus projects built. Green CI builds on every push." width="100%">
 
 <img src="assets/motion/divider.svg" alt="" width="100%">
 
